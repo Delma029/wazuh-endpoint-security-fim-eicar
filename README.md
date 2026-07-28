@@ -2,8 +2,6 @@
 
 > Two independent endpoint detection mechanisms, validated on the same host: File Integrity Monitoring (does a file's *state* change?) and signature-based antivirus (does a file's *content* match something known-malicious?). Neither alone tells the full story — this project proves both, separately, on the same artifact.
 
-**Author:** [Your Name] · **Date:** July 28, 2026 · **Lab Environment:** Ubuntu Server (Wazuh Manager, self-monitored as Agent 000)
-
 ## Contents
 - [Objective](#objective)
 - [Environment](#environment)
